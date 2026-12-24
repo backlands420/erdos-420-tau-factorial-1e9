@@ -68,3 +68,7 @@ Computation: Claude Opus (Anthropic, via Claude Code) for backlands420.
 ## Second session (independent recheck, 24 Dec 2026)
 
 A separate session, on another machine and without the authors' conversation, ran `checks/brute420.py 3000` (exact Fractions): bands k = 1..7 match `results/e420_1p3e9.txt` in every column (count, F ≥ 2, F < 3/2, min F and max F with their n).
+
+## Context added 24 Dec 2026
+
+The density of F(log n, n) in (1, ∞) has been proved in Lean by plasma-ai (github.com/plasma-ai/erdos-420); the histogram here is only an illustration. davidbp87-droid (github.com/davidbp87-droid/erdos-420-dyadic-minima) has a census for C = 1, 2, 3 up to 5·10^7. This repository's own contribution is the exact C = 1 table up to 1.32·10^9.
